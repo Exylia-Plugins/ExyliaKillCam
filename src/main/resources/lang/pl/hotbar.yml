@@ -1,0 +1,27 @@
+# Przycisk na pasku szybkiego dostępu podczas oglądania killcama.
+#
+# Rysowany po stronie klienta, nigdy nie trafia do ekwipunku: przedmioty gracza
+# zostają pod spodem i wracają, gdy killcam się kończy. Sloty 0-8 to pasek szybkiego dostępu.
+
+menu-version: 1
+
+lock: FULL
+pickup: false
+hide_rest: true
+
+items:
+
+  skip:
+    slot: 4
+    material: BARRIER
+    name: "{letters}Killcam {letters_black}▸ <gradient:{error}:{error_light}>Pomiń</gradient>"
+    lore:
+      - "{letters_black}Akcja killcama"
+      - ""
+      - "{error}✎ Informacje"
+      - " {letters}Opuść killcam i wróć"
+      - " {letters}tam, gdzie byłeś."
+      - ""
+      - "{error}» Kliknij, aby pominąć"
+    actions:
+      - 'exyliakillcam:skip'

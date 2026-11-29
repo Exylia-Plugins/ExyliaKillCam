@@ -1,0 +1,71 @@
+# NIE EDYTUJ — GENEROWANE PONOWNIE PRZY KAŻDYM STARCIE.
+#
+# Ustawienia, które admin dostraja, jedna karta na moduł. Wszystko inne zostaje w plikach.
+
+title: "{primary}&lKILLCAM {letters_black}» {highlight}Ustawienia"
+size: 27
+type: SIMPLE
+
+open_sounds:
+  - "minecraft:block.ender_chest.open|1.0|1.4"
+click_sounds:
+  - "minecraft:block.note_block.hat|1.0|1.0"
+close_sounds:
+  - "minecraft:block.barrel.close|1.0|0.7"
+
+filler:
+  global:
+    material: GRAY_STAINED_GLASS_PANE
+    hide_tooltip: true
+
+items:
+  header:
+    slot: 4
+    material: COMPARATOR
+    name: "<gradient:{primary}:{secondary_light}>Ustawienia</gradient>"
+    lore:
+      - "{letters_black}Ustawienia Killcam"
+      - ""
+      - "{primary}✎ Informacje"
+      - " {letters}Ustawienia warte zmiany w"
+      - " {letters}grze, pogrupowane tematycznie."
+      - " {letters}Reszta zostaje w plikach."
+
+  playback:
+    slot: 12
+    material: SPYGLASS
+    name: "{letters}Ustawienia {letters_black}▸ <gradient:{primary}:{secondary_light}>Odtwarzanie</gradient>"
+    lore:
+      - "{letters_black}Strona ustawień"
+      - ""
+      - "{primary}✎ Informacje"
+      - " {letters}Długość, prędkość i widok."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:clock} {letters}Przed śmiercią{letters_black}: %playback_killcam_seconds_before%"
+      - "  {letters_black}· {info}{icon:clock} {letters}Zwolnione tempo{letters_black}: %playback_killcam_slow_motion_seconds%"
+      - ""
+      - "{primary}{icon:click} Kliknij, aby otworzyć"
+      - "{letters_black}Każde ustawienie wyjaśnione."
+    actions:
+      - "exyliakillcam:settings_page playback"
+
+  deaths:
+    slot: 14
+    material: BONE
+    name: "{letters}Ustawienia {letters_black}▸ <gradient:{primary}:{secondary_light}>Śmierci</gradient>"
+    lore:
+      - "{letters_black}Strona ustawień"
+      - ""
+      - "{primary}✎ Informacje"
+      - " {letters}Moby, światy i jak długo"
+      - " {letters}śmierć można obejrzeć."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:clock} {letters}Powtórka{letters_black}: %deaths_killcam_rewatch_minutes%"
+      - "  {letters_black}· {info}{icon:star} {letters}Śmierci od mobów{letters_black}: %deaths_deaths_mobs%"
+      - ""
+      - "{primary}{icon:click} Kliknij, aby otworzyć"
+      - "{letters_black}Każde ustawienie wyjaśnione."
+    actions:
+      - "exyliakillcam:settings_page deaths"
