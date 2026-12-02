@@ -1,0 +1,27 @@
+# Il pulsante nella hotbar durante la visione di una killcam.
+#
+# Disegnato sul client, mai inserito nell'inventario: gli oggetti del giocatore
+# restano sotto e tornano quando la killcam finisce. Gli slot 0-8 sono la hotbar.
+
+menu-version: 1
+
+lock: FULL
+pickup: false
+hide_rest: true
+
+items:
+
+  skip:
+    slot: 4
+    material: BARRIER
+    name: "{letters}Killcam {letters_black}▸ <gradient:{error}:{error_light}>Salta</gradient>"
+    lore:
+      - "{letters_black}Azione killcam"
+      - ""
+      - "{error}✎ Informazioni"
+      - " {letters}Esci dalla killcam e torna"
+      - " {letters}dov'eri."
+      - ""
+      - "{error}» Clicca per saltare"
+    actions:
+      - 'exyliakillcam:skip'
