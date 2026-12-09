@@ -27,8 +27,6 @@ libraries:
   # one that ExyliaLib later needs is a server that starts and then cannot write.
   # Aligned on purpose: two lists that drift are how a MariaDB server ended up
   # being sent MySQL 8 syntax.
-  - 'io.github.revxrsal:lamp.common:4.0.0-rc.17'
-  - 'io.github.revxrsal:lamp.bukkit:4.0.0-rc.17'
   - 'com.github.ben-manes.caffeine:caffeine:3.2.4'
   - 'com.zaxxer:HikariCP:5.1.0'
   - 'com.h2database:h2:2.2.224'

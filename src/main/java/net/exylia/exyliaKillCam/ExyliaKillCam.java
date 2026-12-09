@@ -22,7 +22,7 @@ import net.exylia.lib.util.teleport.PluginTeleports;
 import net.exylia.lib.util.teleport.Teleports;
 import org.bukkit.command.CommandSender;
 import org.bukkit.plugin.java.JavaPlugin;
-import revxrsal.commands.bukkit.BukkitLamp;
+import net.exylia.lib.command.lamp.ExyliaLamp;
 
 import java.util.Locale;
 
@@ -87,7 +87,7 @@ public final class ExyliaKillCam {
 
         plugin.getServer().getPluginManager().registerEvents(new KillCamListener(plugin, killCams), plugin);
 
-        BukkitLamp.builder(plugin).build().register(new KillCamCommand());
+        ExyliaLamp.of(plugin).build().register(new KillCamCommand());
 
         reloads = Reloads.of(plugin)
                 .step("configs", () -> {
