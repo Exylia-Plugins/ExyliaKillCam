@@ -87,7 +87,7 @@ public final class ExyliaKillCam {
 
         plugin.getServer().getPluginManager().registerEvents(new KillCamListener(plugin, killCams), plugin);
 
-        ExyliaLamp.of(plugin).build().register(new KillCamCommand());
+        ExyliaLamp.of(plugin).register(new KillCamCommand());
 
         reloads = Reloads.of(plugin)
                 .step("configs", () -> {
