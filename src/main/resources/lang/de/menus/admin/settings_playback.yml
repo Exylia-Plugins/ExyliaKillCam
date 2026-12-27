@@ -2,7 +2,7 @@
 #
 # Wie eine Killcam abgespielt wird. Alles andere steht in der config.yml.
 
-title: "{primary}&lEINSTELLUNGEN {letters_black}» {highlight}Wiedergabe"
+title: "{primary}&lCONFIG {letters_black}» {highlight}Wiedergabe"
 size: 27
 type: SIMPLE
 

@@ -3,7 +3,7 @@
 # Wird nur auf dem Client gezeichnet und nie ins Inventar gelegt: Die eigenen Items
 # des Zuschauers bleiben darunter und kommen zurück, wenn die Killcam endet. Slots 0-8 sind die Hotbar.
 
-menu-version: 1
+menu-version: 2
 
 lock: FULL
 pickup: false

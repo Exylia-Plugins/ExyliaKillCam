@@ -3,7 +3,7 @@
 # Disegnato sul client, mai inserito nell'inventario: gli oggetti del giocatore
 # restano sotto e tornano quando la killcam finisce. Gli slot 0-8 sono la hotbar.
 
-menu-version: 1
+menu-version: 2
 
 lock: FULL
 pickup: false

@@ -2,7 +2,7 @@
 #
 # Hvordan en killcam spilles av. Alt annet står i config.yml.
 
-title: "{primary}&lINNSTILLINGER {letters_black}» {highlight}Avspilling"
+title: "{primary}&lOPPSETT {letters_black}» {highlight}Avspilling"
 size: 27
 type: SIMPLE
 

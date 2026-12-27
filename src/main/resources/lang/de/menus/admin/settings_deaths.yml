@@ -2,7 +2,7 @@
 #
 # Welche Tode eine Killcam bekommen und was aufgezeichnet wird. Alles andere steht in der config.yml.
 
-title: "{primary}&lEINSTELLUNGEN {letters_black}» {highlight}Tode"
+title: "{primary}&lCONFIG {letters_black}» {highlight}Tode"
 size: 27
 type: SIMPLE
 

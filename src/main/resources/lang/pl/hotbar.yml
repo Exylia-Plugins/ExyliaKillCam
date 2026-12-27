@@ -3,7 +3,7 @@
 # Rysowany po stronie klienta, nigdy nie trafia do ekwipunku: przedmioty gracza
 # zostają pod spodem i wracają, gdy killcam się kończy. Sloty 0-8 to pasek szybkiego dostępu.
 
-menu-version: 1
+menu-version: 2
 
 lock: FULL
 pickup: false

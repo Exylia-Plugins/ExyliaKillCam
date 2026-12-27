@@ -2,7 +2,7 @@
 #
 # Come viene riprodotta una killcam. Tutto il resto è in config.yml.
 
-title: "{primary}&lIMPOSTAZIONI {letters_black}» {highlight}Riproduzione"
+title: "{primary}&lCONFIG {letters_black}» {highlight}Riproduzione"
 size: 27
 type: SIMPLE
 

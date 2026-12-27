@@ -2,7 +2,7 @@
 #
 # Hvilke dødsfall som får killcam og hva som tas opp. Alt annet står i config.yml.
 
-title: "{primary}&lINNSTILLINGER {letters_black}» {highlight}Dødsfall"
+title: "{primary}&lOPPSETT {letters_black}» {highlight}Dødsfall"
 size: 27
 type: SIMPLE
 

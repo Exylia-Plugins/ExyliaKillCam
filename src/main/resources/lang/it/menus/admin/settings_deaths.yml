@@ -2,7 +2,7 @@
 #
 # Quali morti ottengono una killcam e cosa viene registrato. Tutto il resto è in config.yml.
 
-title: "{primary}&lIMPOSTAZIONI {letters_black}» {highlight}Morti"
+title: "{primary}&lCONFIG {letters_black}» {highlight}Morti"
 size: 27
 type: SIMPLE
 

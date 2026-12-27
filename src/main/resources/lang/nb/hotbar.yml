@@ -3,7 +3,7 @@
 # Tegnes hos klienten, legges aldri i inventaret: seerens egne gjenstander
 # ligger under og kommer tilbake når killcammen slutter. Plass 0-8 er hurtiglinjen.
 
-menu-version: 1
+menu-version: 2
 
 lock: FULL
 pickup: false

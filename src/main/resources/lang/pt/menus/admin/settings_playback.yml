@@ -2,7 +2,7 @@
 #
 # How a killcam plays. Everything else is in config.yml.
 
-title: "{primary}&lCONFIGURAÇÕES {letters_black}» {highlight}Reprodução"
+title: "{primary}&lCONFIG {letters_black}» {highlight}Reprodução"
 size: 27
 type: SIMPLE
 
