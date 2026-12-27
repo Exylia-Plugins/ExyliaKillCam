@@ -42,7 +42,7 @@ ExyliaLib checks this plugin's GitHub releases and announces a new version in th
 - `recording.radius`, `recording.hide-vanished`: what the killcam shows around the victim.
 - `kill-effects.replay`: the killer's ExyliaKillEffect effect at the end.
 
-Messages and the hotbar live in `lang/<code>/` (English, Spanish, Portuguese, French, Russian and Turkish); `language` in `config.yml` picks one, or `default` follows ExyliaLib.
+Messages and the hotbar live in `lang/<code>/` (English, Spanish, Portuguese, French, Russian, Turkish and Norwegian); `language` in `config.yml` picks one, or `default` follows ExyliaLib.
 
 ## Commands
 

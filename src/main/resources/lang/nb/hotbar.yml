@@ -1,0 +1,27 @@
+# Knappen på hurtiglinjen mens man ser en killcam.
+#
+# Tegnes hos klienten, legges aldri i inventaret: seerens egne gjenstander
+# ligger under og kommer tilbake når killcammen slutter. Plass 0-8 er hurtiglinjen.
+
+menu-version: 1
+
+lock: FULL
+pickup: false
+hide_rest: true
+
+items:
+
+  skip:
+    slot: 4
+    material: BARRIER
+    name: "{letters}Killcam {letters_black}▸ <gradient:{error}:{error_light}>Hopp over</gradient>"
+    lore:
+      - "{letters_black}Killcam-handling"
+      - ""
+      - "{error}✎ Informasjon"
+      - " {letters}Forlat killcammen og gå tilbake"
+      - " {letters}dit du var."
+      - ""
+      - "{error}» Klikk for å hoppe over"
+    actions:
+      - 'exyliakillcam:skip'

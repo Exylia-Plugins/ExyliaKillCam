@@ -1,0 +1,71 @@
+# DO NOT EDIT — REGENERATED ON EVERY STARTUP.
+#
+# Innstillinger en admin justerer, ett kort per modul. Alt annet blir i filene.
+
+title: "{primary}&lKILLCAM {letters_black}» {highlight}Innstillinger"
+size: 27
+type: SIMPLE
+
+open_sounds:
+  - "minecraft:block.ender_chest.open|1.0|1.4"
+click_sounds:
+  - "minecraft:block.note_block.hat|1.0|1.0"
+close_sounds:
+  - "minecraft:block.barrel.close|1.0|0.7"
+
+filler:
+  global:
+    material: GRAY_STAINED_GLASS_PANE
+    hide_tooltip: true
+
+items:
+  header:
+    slot: 4
+    material: COMPARATOR
+    name: "<gradient:{primary}:{secondary_light}>Innstillinger</gradient>"
+    lore:
+      - "{letters_black}Innstillinger for killcam"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Innstillingene det er verdt å"
+      - " {letters}endre i spillet, etter tema."
+      - " {letters}Resten blir i filene."
+
+  playback:
+    slot: 12
+    material: SPYGLASS
+    name: "{letters}Innstillinger {letters_black}▸ <gradient:{primary}:{secondary_light}>Avspilling</gradient>"
+    lore:
+      - "{letters_black}Innstillingsside"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Lengde, fart og synsvinkel."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:clock} {letters}Før døden{letters_black}: %playback_killcam_seconds_before%"
+      - "  {letters_black}· {info}{icon:clock} {letters}Sakte film{letters_black}: %playback_killcam_slow_motion_seconds%"
+      - ""
+      - "{primary}{icon:click} Klikk for å åpne"
+      - "{letters_black}Hver innstilling, forklart."
+    actions:
+      - "exyliakillcam:settings_page playback"
+
+  deaths:
+    slot: 14
+    material: BONE
+    name: "{letters}Innstillinger {letters_black}▸ <gradient:{primary}:{secondary_light}>Dødsfall</gradient>"
+    lore:
+      - "{letters_black}Innstillingsside"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Mobs, verdener og hvor lenge et"
+      - " {letters}dødsfall kan ses."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:clock} {letters}Se igjen{letters_black}: %deaths_killcam_rewatch_minutes%"
+      - "  {letters_black}· {info}{icon:star} {letters}Mob-dødsfall{letters_black}: %deaths_deaths_mobs%"
+      - ""
+      - "{primary}{icon:click} Klikk for å åpne"
+      - "{letters_black}Hver innstilling, forklart."
+    actions:
+      - "exyliakillcam:settings_page deaths"

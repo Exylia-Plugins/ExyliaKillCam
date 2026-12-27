@@ -1,0 +1,173 @@
+# DO NOT EDIT — REGENERATED ON EVERY STARTUP.
+#
+# Hvordan en killcam spilles av. Alt annet står i config.yml.
+
+title: "{primary}&lINNSTILLINGER {letters_black}» {highlight}Avspilling"
+size: 27
+type: SIMPLE
+
+open_sounds:
+  - "minecraft:block.ender_chest.open|1.0|1.4"
+click_sounds:
+  - "minecraft:block.note_block.hat|1.0|1.0"
+close_sounds:
+  - "minecraft:block.barrel.close|1.0|0.7"
+
+filler:
+  global:
+    material: GRAY_STAINED_GLASS_PANE
+    hide_tooltip: true
+
+items:
+  header:
+    slot: 4
+    material: SPYGLASS
+    name: "<gradient:{primary}:{secondary_light}>Avspilling</gradient>"
+    lore:
+      - "{letters_black}Innstillinger for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Hva en killcam viser og hvordan."
+
+  killcam-default-mode:
+    slot: 10
+    material: COMPARATOR
+    name: "{letters}Avspilling {letters_black}▸ <gradient:{primary}:{secondary_light}>Standardmodus</gradient>"
+    lore:
+      - "{letters_black}Innstilling for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Det spillere får til de velger"
+      - " {letters}med {highlight}/killcam mode{letters}."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:star} {letters}Modus{letters_black}: %playback_killcam_default_mode%"
+      - "  {letters_black}· {info}{icon:book} {letters}Standard{letters_black}: %playback_killcam_default_mode_default%"
+      - ""
+      - "%playback_killcam_default_mode_click%"
+    actions:
+      - "exyliakillcam:setting playback killcam.default-mode"
+
+  killcam-seconds-before:
+    slot: 11
+    material: CLOCK
+    name: "{letters}Avspilling {letters_black}▸ <gradient:{primary}:{secondary_light}>Sekunder før</gradient>"
+    lore:
+      - "{letters_black}Innstilling for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Hvor mye av kampen som vises"
+      - " {letters}før dødsfallet."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:clock} {letters}Lengde{letters_black}: %playback_killcam_seconds_before%"
+      - "  {letters_black}· {info}{icon:book} {letters}Standard{letters_black}: %playback_killcam_seconds_before_default%"
+      - ""
+      - "%playback_killcam_seconds_before_click%"
+    actions:
+      - "exyliakillcam:setting playback killcam.seconds-before"
+
+  killcam-slow-motion-seconds:
+    slot: 12
+    material: SNOWBALL
+    name: "{letters}Avspilling {letters_black}▸ <gradient:{primary}:{secondary_light}>Sakte film</gradient>"
+    lore:
+      - "{letters_black}Innstilling for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Siste øyeblikk før dødsfallet"
+      - " {letters}går sakte. {highlight}0 {letters}er aldri."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:clock} {letters}Lengde{letters_black}: %playback_killcam_slow_motion_seconds%"
+      - "  {letters_black}· {info}{icon:book} {letters}Standard{letters_black}: %playback_killcam_slow_motion_seconds_default%"
+      - ""
+      - "%playback_killcam_slow_motion_seconds_click%"
+    actions:
+      - "exyliakillcam:setting playback killcam.slow-motion-seconds"
+
+  killcam-slow-motion-speed:
+    slot: 13
+    material: FEATHER
+    name: "{letters}Avspilling {letters_black}▸ <gradient:{primary}:{secondary_light}>Sakte fart</gradient>"
+    lore:
+      - "{letters_black}Innstilling for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Hvor fort den sakte filmen går:"
+      - " {letters}{highlight}0.5 {letters}er halv fart."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:star} {letters}Fart{letters_black}: %playback_killcam_slow_motion_speed%"
+      - "  {letters_black}· {info}{icon:book} {letters}Standard{letters_black}: %playback_killcam_slow_motion_speed_default%"
+      - ""
+      - "%playback_killcam_slow_motion_speed_click%"
+    actions:
+      - "exyliakillcam:setting playback killcam.slow-motion-speed"
+
+  killcam-first-person:
+    slot: 14
+    material: ENDER_EYE
+    name: "{letters}Avspilling {letters_black}▸ <gradient:{primary}:{secondary_light}>Førsteperson</gradient>"
+    lore:
+      - "{letters_black}Innstilling for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Se gjennom drapsmannens øyne."
+      - " {letters}Av viser det bak offeret."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:star} {letters}Tilstand{letters_black}: %playback_killcam_first_person%"
+      - "  {letters_black}· {info}{icon:book} {letters}Standard{letters_black}: %playback_killcam_first_person_default%"
+      - ""
+      - "%playback_killcam_first_person_click%"
+    actions:
+      - "exyliakillcam:setting playback killcam.first-person"
+
+  killcam-hold-seconds:
+    slot: 15
+    material: SKELETON_SKULL
+    name: "{letters}Avspilling {letters_black}▸ <gradient:{primary}:{secondary_light}>Bli på liket</gradient>"
+    lore:
+      - "{letters_black}Innstilling for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Hvor lenge kameraet blir på liket"
+      - " {letters}for fallet og drapseffekten."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:clock} {letters}Lengde{letters_black}: %playback_killcam_hold_seconds%"
+      - "  {letters_black}· {info}{icon:book} {letters}Standard{letters_black}: %playback_killcam_hold_seconds_default%"
+      - ""
+      - "%playback_killcam_hold_seconds_click%"
+    actions:
+      - "exyliakillcam:setting playback killcam.hold-seconds"
+
+  killcam-narrate-hits:
+    slot: 16
+    material: WRITABLE_BOOK
+    name: "{letters}Avspilling {letters_black}▸ <gradient:{primary}:{secondary_light}>Fortell treff</gradient>"
+    lore:
+      - "{letters_black}Innstilling for avspilling"
+      - ""
+      - "{primary}✎ Informasjon"
+      - " {letters}Skriver hvert treff offeret fikk i"
+      - " {letters}chatten når kameraet passerer."
+      - ""
+      - "{primary}✦ Status"
+      - "  {letters_black}· {info}{icon:book} {letters}Tilstand{letters_black}: %playback_killcam_narrate_hits%"
+      - "  {letters_black}· {info}{icon:book} {letters}Standard{letters_black}: %playback_killcam_narrate_hits_default%"
+      - ""
+      - "%playback_killcam_narrate_hits_click%"
+    actions:
+      - "exyliakillcam:setting playback killcam.narrate-hits"
+
+  back:
+    slot: 22
+    sound: "minecraft:item.bundle.remove_one|1.0|0.5"
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjIzZmI2NzQyOTcxNmIyMWJjNmU4ZTdkNjY5Y2VkZGY2NWIxM2UwNzkwYTVjZTU1YjJlMDc3YjgyZDE5ZTEyNCJ9fX0='
+    name: "{letters}Tilbake {letters_black}▸ <gradient:{error}:{error_light}>Innstillinger</gradient>"
+    lore:
+      - "{error}{icon:click} Klikk for å gå tilbake"
+    actions:
+      - "exyliakillcam:settings_hub"
